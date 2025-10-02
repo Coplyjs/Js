@@ -1,17 +1,15 @@
-/* Fontes e variáveis de cor */
-@import url('https://fonts.googleapis.com/css2?family=Popins:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Popins:wght@400;600&display=swap');
 
 :root {
-    --cor-fundo: #121212; /* Fundo geral escuro */
-    --cor-container: #1e1e2f; /* Container com tom mais claro */
-    --cor-primaria: #7c3aed; /* Roxo escuro / violeta */
-    --cor-texto-principal: #f1f1f1; /* Texto principal claro */
-    --cor-texto-secundario: #b0b0b0; /* Texto secundário acinzentado */
-    --cor-borda: #2c2c3c; /* Bordas sutis */
-    --fonte-principal: 'Popins', sans-serif;
+    --cor-fundo: #121014;          /* preto quase total, fundo escuro */
+    --cor-container: #1f1a2e;      /* roxo escuro, container */
+    --cor-primaria: #9b59b6;       /* roxo vibrante */
+    --cor-texto-principal: #e0d9f7; /* texto claro para contraste */
+    --cor-texto-secundario: #b299d6; /* roxo mais suave para texto secundário */
+    --cor-borda: #6e4aa7;          /* roxo médio para bordas */
+    --fonte-principal: 'Poppins', sans-serif;
 }
 
-/* 2. Estilos Gerais */
 body {
     background-color: var(--cor-fundo);
     color: var(--cor-texto-principal);
@@ -24,23 +22,22 @@ body {
     overflow: hidden;
 }
 
-/* Estilo do canvas de fundo */
 #background-canvas {
     position: fixed;
-    top: 0;
-    left: 0;
+    top: 0px;
+    left: 0px;
     width: 100%;
     height: 100%;
+
     z-index: -1;
 }
 
-/* 4. O container do formulário (Desing Clássico) */
 .container {
     width: 380px;
     padding: 40px;
     background-color: var(--cor-container);
     border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(124, 58, 237, 0.1); /* sombra roxa suave */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0, 0.1);
     text-align: center;
     border: 1px solid var(--cor-borda);
 }
@@ -53,10 +50,11 @@ h1 {
 .subtitulo {
     color: var(--cor-texto-secundario);
     margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 
-/* 5. Estilos dos campos do formulário */
+/* Comentário */
+
 input, button {
     width: 100%;
     box-sizing: border-box;
@@ -65,35 +63,41 @@ input, button {
     font-family: var(--fonte-principal);
     border-radius: 8px;
     border: 1px solid var(--cor-borda);
-    background-color: #2a2a3b; /* fundo dos inputs */
-    color: var(--cor-texto-principal);
     transition: all 0.3s ease;
-    margin: 10px 0;
+
 }
 
-input::placeholder {
-    color: #888; /* placeholder mais claro */
+input {
+    background-color: var(--cor-fundo);
+    color: white;
 }
 
-input:focus {
+::placeholder{
+    background-color: var(--cor-fundo);
+    color: white;
+}
+
+input:focus{
     outline: none;
     border-color: var(--cor-primaria);
-    box-shadow: 0 0 8px rgba(124, 58, 237, 0.3);
+
 }
 
-button {
+button{
     cursor: pointer;
     font-weight: 600;
     background-color: var(--cor-primaria);
     color: white;
     border: none;
+    margin: 10px 0;
+
 }
 
-button:hover {
+button:hover{
     opacity: 0.85;
 }
 
-#resultado {
+#resultado{
     margin-top: 20px;
     font-size: 18px;
     font-weight: 600;
@@ -103,6 +107,6 @@ button:hover {
     transition: opacity 0.5s ease;
 }
 
-#resultado.visivel {
+#resultado.visível{
     opacity: 1;
 }
